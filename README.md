@@ -6,6 +6,13 @@ The main question is whether current general practice appointment capacity is su
 
 **To perform the analysis I used Python within a Jupyter Notebook environment, including packages like pandas, numpy, seaborn or matplotlib.**
 
+## Datasets used:
+1. 'actual_duration'
+2. 'appointments_regional'
+3. 'national_categories'
+4. 'tweets'
+5. 'metadata_nhs'
+
 ## **Key recommendations:**
 1. Pilot appointment reminders. Run a reminder pilot in E54000008 and E54000048, one as the test region and one as the control (assigned randomly). Those regions were chosen based on their similarity in appointment_count and attendance_rate trends.
  The reminders should target bookings made 15+ days in advance with an option to cancel or rebook. Success means attendance rising more in the test region than in the control, each measured against its own baseline, over several months. The results should be treated as indicative.
