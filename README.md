@@ -22,7 +22,7 @@ The main question is whether current general practice appointment capacity is su
 3.	Daily capacity benchmarks are very often exceeded on earlier days of the work week, with the heaviest-workload day reaching 1,480,000 appointments (that exceeds the maximum capacity benchmark by almost 25%).
 
     <p align="center">
-  	<img src="charts/daily_capcity.png" alt="daily capacity is more exceed during earlier days of the work-week" width="600">
+  	<img src="charts/daily_capacity.png" alt="daily capacity is more exceed during earlier days of the work-week" width="600">
     </p>
     
 4.	October and November were months where monthly capacity benchmark threshold was surpassed by the widest margin. They also saw substantially higher weekend activity and are the months were clinical types ('Planned Clinical Procedure' (+65%) and 'Planned Clinics' (+28%)) of appointment spiked up the most.
