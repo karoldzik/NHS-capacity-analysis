@@ -1,4 +1,4 @@
-# NHS-capacity-analysis
+# NHS Capacity Analysis
 
 ## Overview:
 As part of a data analytics team, I was contracted by the NHS to answer high-level questions on missed appointments, capacity, and the use of external social media data. 
