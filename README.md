@@ -5,7 +5,7 @@ As part of a data analytics team, I was contracted by the NHS to answer high-lev
 The main question is whether current general practice appointment capacity is sufficient, or could pressure be relieved by redistributing existing resources, or reducing missed appointments, rather than increasing the budget. 1.2 million appointments on national level was provided as the daily appointment count maximum capacity benchmark.
 
 **To perform the analysis I used Python within a Jupyter Notebook environment, including packages like pandas, numpy, seaborn or matplotlib.**
-
+<br>
 ## **Key findings:**
 1.	There's a clear association between attendance rate and waiting time (between booking and appointment). It goes down from 96% for 'Same Day' to 76% for 'More than 28 days'.
 
@@ -38,7 +38,7 @@ The main question is whether current general practice appointment capacity is su
     </p>
     
 6. Twitter data set is of limited use. It introduces an ethical dilemma regarding digital and selection biases - demographics of twitter are not including all groups, especially the older ones which are arguably often more likely to need NHS services. Even despite that the dataset was not relevant – plenty of tweets were promotional or relating to US politics, which after sense-checking a small sample, I confirmed with AI API use. AI API could still be a useful tool, that could be utilised to categorise other patient responses, like surveys. It could be also used to check social sentiment of social media data, however for that more relevant data would have to be collected, perhaps using UK related hashtags like #NHS or #gp. Still, analysing that data would have its limitations, with the knowledge that older people would be less represented.
-
+<br>
 
 ## **Key recommendations:**
 1. Pilot appointment reminders. Run a reminder pilot in E54000008 and E54000048, one as the test region and one as the control (assigned randomly). Those regions were chosen based on their similarity in appointment_count and attendance_rate trends.
@@ -49,9 +49,9 @@ Better attendance from the pilot would also free some slots. Before committing e
 3. Data merging and recording. Category, mode, wait time and attendance cannot currently be linked at appointment level. Better, less coarse data recording (like hcp_type) and a linked dataset would let questions regarding service_type, appointmend_mode or duration to be answered directly. 
 
 ### **Business Question Answer: Capacity is not sufficient on current working-day volumes, but a share of the gap is recoverable through reducing missed appointments before any budget increase.**
+<br>
 
-
-## Datasets used for the analysis:
+#### Datasets used for the analysis:
 1. 'actual_duration'
 2. 'appointments_regional'
 3. 'national_categories'
