@@ -9,9 +9,9 @@ The main question is whether current general practice appointment capacity is su
 ## **Key findings:**
 1.	There's a clear association between attendance rate and waiting time (between booking and appointment). It goes down from 96% for 'Same Day' to 76% for 'More than 28 days'.
 2.	Regions with a higher share of Planned Clinics and ‘Other’ appointments had higher attendance (r ≈ 0.5), and those with more Inconsistent Mapping had lower attendance (r ≈ -0.67). This is a data quality signal that could mean inconsistency in category mapping is tied to data recording in other columns.
-
-  	<img src="charts/monthly_capacity_vs_count.png" alt="Monthly appointments against capacity" width="400">
-  	
+    <p align="center">
+  	<img src="charts/monthly_capacity_vs_count.png" alt="Monthly appointments against capacity" width="600">
+    </p>
 4. Attendance falls more steeply with waiting time for face-to-face (0.96 to 0.76) appointments than for telephone or video ones (~0.97 to 0.84). This could be the mode itself, or simply that appointment types that are usually done in person (home visits, procedures) differ from those done by phone. 
 5.	Daily capacity benchmarks are very often exceeded on earlier days of the work week, with the heaviest-workload day reaching 1,480,000 appointments (that exceeds the maximum capacity benchmark by almost 25%).
 6.	October and November were months where the threshold was surpassed by the widest margin. They also saw substantially higher weekend activity and are the months were clinical types ('Planned Clinical Procedure' (+65%) and 'Planned Clinics' (+28%)) of appointment spiked up the most. 
