@@ -6,12 +6,6 @@ The main question is whether current general practice appointment capacity is su
 
 **To perform the analysis I used Python within a Jupyter Notebook environment, including packages like pandas, numpy, seaborn or matplotlib.**
 
-## Datasets used:
-1. 'actual_duration'
-2. 'appointments_regional'
-3. 'national_categories'
-4. 'tweets'
-5. 'metadata_nhs'
 
 ## **Key recommendations:**
 1. Pilot appointment reminders. Run a reminder pilot in E54000008 and E54000048, one as the test region and one as the control (assigned randomly). Those regions were chosen based on their similarity in appointment_count and attendance_rate trends.
@@ -23,3 +17,12 @@ Better attendance from the pilot would also free some slots. Before committing e
 
 ### **Business Question Answer: Capacity is not sufficient on current working-day volumes, but a share of the gap is recoverable through reducing missed appointments before any budget increase.**
 
+
+## Datasets used for the analysis:
+1. 'actual_duration'
+2. 'appointments_regional'
+3. 'national_categories'
+4. 'tweets'
+5. 'metadata_nhs'
+
+source: https://drive.google.com/drive/folders/14I6ntCMs_W-Ak7HFttY_pqZeTSYoSA0U?usp=sharing
